@@ -1,0 +1,12 @@
+{
+ "id": "fast_run",
+ "name": "fast_run",
+ "version": "1.0",
+ "author": "F",
+ "api": 1,
+ "type": "data",
+ "settings": {
+  "run_speed": 6.5,
+  "jump_velocity": 6
+ }
+}

@@ -1,0 +1,11 @@
+{
+ "id": "double_jump",
+ "name": "double_jump",
+ "version": "1.0",
+ "author": "F",
+ "api": 1,
+ "type": "data",
+ "settings": {
+  "double_jump": 1
+ }
+}

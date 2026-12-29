@@ -1,0 +1,9 @@
+{
+ "id": "rami_character",
+ "name": "rami_character",
+ "version": "1.0",
+ "author": "F",
+ "api": 1,
+ "type": "character",
+ "model": "rami_character.glb"
+}

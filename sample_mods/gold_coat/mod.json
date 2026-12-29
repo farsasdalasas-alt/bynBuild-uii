@@ -1,0 +1,9 @@
+{
+ "id": "gold_coat",
+ "name": "gold_coat",
+ "version": "1.0",
+ "author": "F",
+ "api": 1,
+ "type": "clothing",
+ "model": "gold_coat.glb"
+}

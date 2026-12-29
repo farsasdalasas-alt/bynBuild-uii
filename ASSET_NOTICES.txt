@@ -1,0 +1,13 @@
+F Engine Test 0.1.8 - asset notices
+
+Character (human.glb): built by tools/build_human.py from the MakeHuman base mesh, shape targets,
+skeleton definition, vertex weights and UV masks. Those assets are released under CC0 1.0 Universal
+(public domain dedication, commercial use allowed) by the MakeHuman project,
+https://github.com/makehumancommunity/mpfb2 (commit 30c159e4632ce72a6c0c6ec9650987cf432608cc).
+Copyright holders at the time of the CC0 release: Data Collection AB, Joel Palmius, Jonas Hauquier.
+No MakeHuman or MPFB program code (GPL) is included or used.
+
+Skin, eye, hair and cloth textures, garments, animations and app icons were generated for this
+project. The project owner has not yet chosen a public license for them.
+Internal engine test build.
+Godot Engine and its third-party components are listed below.

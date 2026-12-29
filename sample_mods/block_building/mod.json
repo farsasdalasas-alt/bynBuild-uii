@@ -1,0 +1,14 @@
+{
+ "id": "block_building",
+ "name": "block_building",
+ "version": "1.0",
+ "author": "F",
+ "api": 1,
+ "type": "prop",
+ "model": "block.glb",
+ "position": [
+  0,
+  0,
+  -8
+ ]
+}
